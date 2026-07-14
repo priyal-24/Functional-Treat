@@ -76,8 +76,12 @@ Project Demonstration Video
 The complete project explanation and execution video is available in this repository.
 
 📹 Project_Demonstration_Priyal_Patel.mp4
+The complete project explanation and execution video is available in this repository.
+📹 [▶️ Click here to watch the Project Demonstration Video](./Project_Demonstration_Priyal_Patel.mp4)
 
 Program Output
+Below is a screenshot of the program's output:
+[Program Output Screenshot](./output.png)
 
 Example Console Interaction
 Welcome to the Data Analyzer and Transformer Program
